@@ -1,0 +1,1 @@
+./build/2_cuda_sgemm_study/my_sgemm_v1_shared_memory
